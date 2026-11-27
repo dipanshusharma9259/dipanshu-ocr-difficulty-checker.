@@ -1,5 +1,5 @@
 # OCR Difficulty Checker
-
+Live app: https://dipanshu-ocr-difficulty-checker-qumbqdaztckyaytb5avqus.streamlit.app/
 A small image-upload app that estimates whether an image is likely to be easy or difficult for OCR. It reports an OCR ease score, explains the image-quality signals behind the result, and suggests preprocessing steps for weak signals.
 
 ## Run it
